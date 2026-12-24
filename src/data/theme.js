@@ -1,0 +1,38 @@
+export const THEME = {
+  sea: '#e1eae8',
+  ink: '#133961',
+  inkSecondary: '#213f5d',
+  rule: '#163e6866',
+  vermilion: '#a33221',
+  stock: '#fffdf4',
+  land: '#a9c3cc',
+  shadowPrint: '0 6px 14px #183e5630',
+  shadowLetter: '0 12px 32px #12345327',
+  shadowMount: '1px 5px 12px #12234135',
+  ease: 'cubic-bezier(.18,.7,.2,1)',
+};
+
+export const SITE = {
+  name: 'Sadaf Yo‘li',
+  displayName: 'Ahliddin Sayohat',
+  subtitle: 'Sokin suvlar',
+  noticeLine1: 'Shimoliy Atlantikadagi xayoliy orollar turkumi.',
+  noticeLine2: 'Har bir sohil, kema jadvali va chipta narxi to‘qimadir.',
+  storageRouteKey: 'nacre-gallery-route-v1',
+  storageToolsKey: 'nacre-gallery-tools-v1',
+  mealRateDefault: 26,
+  guestsDefault: 2,
+  guestsMin: 1,
+  guestsMax: 12,
+  daysMin: 1,
+  daysMax: 5,
+  priceMin: 0,
+  priceMax: 9999,
+  maxStartDate: '9999-11-20',
+  defaultCurrency: 'GBP',
+  currencies: {
+    GBP: { code: 'GBP', symbol: '£', label: '£ GBP', rate: 1, suffix: false },
+    USD: { code: 'USD', symbol: '$', label: '$ USD', rate: 1.27, suffix: false },
+    UZS: { code: 'UZS', symbol: 'so‘m', label: 'so‘m UZS', rate: 16200, suffix: true },
+  },
+};

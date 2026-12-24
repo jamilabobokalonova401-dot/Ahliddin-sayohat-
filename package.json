@@ -1,0 +1,14 @@
+{
+  "name": "nacre-passage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nacre Passage \u2014 A guide to eight imagined Atlantic islands",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "start": "npm run build && npm run preview",
+    "dev": "npm run build && npm run preview",
+    "lint": "node --check scripts/build.mjs && node --check scripts/preview.mjs && node --check src/scripts/app.js"
+  }
+}

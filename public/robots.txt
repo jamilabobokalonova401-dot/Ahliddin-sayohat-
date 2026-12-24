@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /my-passage.html
+Disallow: /memories.html
